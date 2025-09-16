@@ -44,7 +44,7 @@ int main() {
     
     // Criar threads
     for (int i = 0; i < NUM_THREADS; i++) {
-        thread_args[i] = i + 1; // Valores: 1, 2, 3, 4, 5
+        thread_args[i] = i + 1; // Valores: 1, 2, 3, 4, 5"
         
         if (pthread_create(&threads[i], NULL, calculate_square, &thread_args[i]) != 0) {
             perror("pthread_create");

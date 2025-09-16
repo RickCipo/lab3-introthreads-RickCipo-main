@@ -13,7 +13,7 @@ void* thread_function(void* arg) {
     // TODO: Implemente aqui
     // Dica: int thread_id = *(int*)arg;
 
-    int thread_id *= (*int)arg;
+    int thread_id = *(int*)arg;
 
     printf("Thread %d: Hello!\n", thread_id);
     
